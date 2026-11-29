@@ -1,6 +1,18 @@
+# HW 1 (dbt)
 target/
 dbt_packages/
 logs/
 .venv/
 .DS_Store
 .user.yml
+
+# HW 2 (Spark / local stand & verification artifacts)
+practice_7/
+.env
+jars/
+*.log
+check.log
+checks.log
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
